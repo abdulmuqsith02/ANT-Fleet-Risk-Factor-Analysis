@@ -1,0 +1,21 @@
+truckid,model,manufacture_year
+T101,Ford,2010
+T102,Ford,2008
+T103,Peterbilt,2011
+T104,Peterbilt,2009
+T105,Caterpillar,2007
+T106,Volvo,2012
+T107,Volvo,2010
+T108,Hino,2011
+T109,Hino,2009
+T110,Navistar,2008
+T111,Navistar,2010
+T112,Oshkosh,2007
+T113,Kenworth,2012
+T114,Kenworth,2009
+T115,Freightliner,2011
+T116,Freightliner,2010
+T117,Western Star,2008
+T118,Western Star,2011
+T119,Crane,2009
+T120,Crane,2010
